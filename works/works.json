@@ -76,7 +76,7 @@
       "Windows RT"
     ],
     "description": "Simple Monitor 是一个无 UI 摄像头应用软件，没有拍照功能，只能监视画面，可以用于将采集卡的画面全屏显示出来。底部上滑可以切换摄像头设备。\nSimple Monitor is a UI-less camera application with no photo-taking functionality. It can only display the live view, and can be used to display a capture card's feed in full screen. Swipe up from the bottom to switch camera devices.",
-    "download": "https://github.com/bingtangxh/Simple-Monitor/releases"
+    "download": "https://github.com/bingtangxh/Simple_Monitor/releases"
   },
   {
     "title": "Monsieur Vérité",
